@@ -1,0 +1,371 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #0A0D14;
+    --bg-surface: #111622;
+    --bg-card: #161B26;
+    --brand-gold: #D4AF37;
+    --brand-gold-light: #E5C07B;
+    --brand-gold-dark: #997922;
+    --brand-gold-glow: rgba(212, 175, 55, 0.35);
+    --brand-charcoal: #141824;
+    --brand-slate: #1A1F2C;
+    --brand-teak: #9A3412;
+    --text-primary: #FAF8F5;
+    --text-secondary: #94A3B8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: #0A0D14;
+    color: #FAF8F5;
+    overflow-x: hidden;
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  /* Cream Light Theme Overrides */
+  html.theme-cream body,
+  [data-theme="cream"] body {
+    background-color: #FFF0D1 !important;
+    color: #664343 !important;
+  }
+
+  /* Custom luxury scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0D14;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #E5C07B;
+  }
+
+  html.theme-cream ::-webkit-scrollbar-track {
+    background: #FFF0D1;
+  }
+  html.theme-cream ::-webkit-scrollbar-thumb {
+    background: #795757;
+  }
+  html.theme-cream ::-webkit-scrollbar-thumb:hover {
+    background: #664343;
+  }
+}
+
+/* Editorial Serif & Typography Classes */
+.font-serif-luxury {
+  font-family: 'Playfair Display', Georgia, Cambria, 'Times New Roman', serif;
+}
+
+.font-sans-ui {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Glassmorphism */
+.glass-panel {
+  background: rgba(17, 22, 34, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass-panel-dark {
+  background: rgba(10, 13, 20, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.theme-cream .glass-panel,
+.theme-cream .glass-panel-dark {
+  background: rgba(255, 240, 209, 0.92) !important;
+  border-color: rgba(121, 87, 87, 0.3) !important;
+  color: #664343 !important;
+}
+
+.glass-pill-green,
+.glass-pill-gold {
+  background: rgba(212, 175, 55, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.theme-cream .glass-pill-gold {
+  background: rgba(121, 87, 87, 0.12) !important;
+  border-color: rgba(121, 87, 87, 0.3) !important;
+  color: #664343 !important;
+}
+
+/* Gradients */
+.green-gradient-text,
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF0D0 0%, #D4AF37 50%, #AA820A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.theme-cream .gold-gradient-text {
+  background: linear-gradient(135deg, #795757 0%, #664343 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.green-gradient-bg,
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA820A 100%);
+}
+
+.theme-cream .gold-gradient-bg {
+  background: linear-gradient(135deg, #795757 0%, #664343 100%) !important;
+}
+
+.charcoal-gradient-bg {
+  background: linear-gradient(135deg, #161B26 0%, #0A0D14 100%);
+}
+
+.theme-cream .charcoal-gradient-bg {
+  background: linear-gradient(135deg, #FAF3E0 0%, #FFF0D1 100%) !important;
+}
+
+.shiny-emerald-bg,
+.shiny-gold-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #B89730 50%, #0A0D14 100%);
+}
+
+.theme-cream .shiny-gold-bg {
+  background: linear-gradient(135deg, #795757 0%, #664343 100%) !important;
+}
+
+/* =========================================================================
+   GLOBAL CREAM LIGHT THEME OVERRIDES (#FFF0D1, #795757, #664343)
+   ========================================================================= */
+
+html.theme-cream,
+html.theme-cream body,
+[data-theme="cream"] body {
+  background-color: #FFF0D1 !important;
+  color: #664343 !important;
+}
+
+html.theme-cream main,
+html.theme-cream section,
+html.theme-cream footer,
+html.theme-cream header,
+html.theme-cream nav,
+[data-theme="cream"] section,
+[data-theme="cream"] footer {
+  background-color: #FFF0D1 !important;
+}
+
+/* Backgrounds */
+html.theme-cream [class*="bg-[#0A0D14]"],
+html.theme-cream [class*="bg-[#0D111A]"],
+html.theme-cream [class*="bg-[#0b0e17]"],
+html.theme-cream [class*="bg-black"],
+html.theme-cream [class*="bg-neutral-900"],
+html.theme-cream [class*="bg-neutral-950"] {
+  background-color: #FFF0D1 !important;
+}
+
+html.theme-cream [class*="bg-[#111622]"],
+html.theme-cream [class*="bg-[#161B26]"],
+html.theme-cream [class*="bg-[#1A202C]"],
+html.theme-cream [class*="bg-[#141824]"],
+html.theme-cream [class*="bg-[#1e293b]"] {
+  background-color: #FAF3E0 !important;
+  border-color: rgba(121, 87, 87, 0.25) !important;
+}
+
+html.theme-cream [class*="hover:bg-[#161B26]"]:hover,
+html.theme-cream [class*="hover:bg-[#111622]"]:hover {
+  background-color: #F5E5C9 !important;
+}
+
+/* Headings & Main Text */
+html.theme-cream h1,
+html.theme-cream h2,
+html.theme-cream h3,
+html.theme-cream h4,
+html.theme-cream h5,
+html.theme-cream [class*="text-white"],
+html.theme-cream [class*="text-[#FAF8F5]"],
+html.theme-cream [class*="text-[#FAF5EE]"],
+html.theme-cream [class*="text-[#E2E8F0]"],
+html.theme-cream [class*="text-[#F1F5F9]"] {
+  color: #664343 !important;
+}
+
+/* Subtitles, Paragraphs & Secondary Text */
+html.theme-cream p,
+html.theme-cream [class*="text-[#94A3B8]"],
+html.theme-cream [class*="text-[#9CA3AF]"],
+html.theme-cream [class*="text-[#E5E7EB]"],
+html.theme-cream [class*="text-[#CBD5E1]"],
+html.theme-cream [class*="text-[#64748B]"],
+html.theme-cream [class*="text-neutral-400"] {
+  color: #795757 !important;
+}
+
+/* Borders */
+html.theme-cream [class*="border-[#D4AF37]"],
+html.theme-cream [class*="border-white/10"],
+html.theme-cream [class*="border-white/20"],
+html.theme-cream [class*="border-white/5"],
+html.theme-cream [class*="border-neutral-800"],
+html.theme-cream [class*="border-[#D4AF37]/20"],
+html.theme-cream [class*="border-[#D4AF37]/30"],
+html.theme-cream [class*="border-[#D4AF37]/40"] {
+  border-color: rgba(121, 87, 87, 0.3) !important;
+}
+
+/* Accents & Icons */
+html.theme-cream [class*="text-[#D4AF37]"],
+html.theme-cream [class*="text-[#E5C07B]"],
+html.theme-cream [class*="text-amber-400"],
+html.theme-cream [class*="text-yellow-400"] {
+  color: #795757 !important;
+}
+
+/* Form Controls & Inputs */
+html.theme-cream input,
+html.theme-cream select,
+html.theme-cream textarea {
+  background-color: #FAF3E0 !important;
+  color: #664343 !important;
+  border-color: rgba(121, 87, 87, 0.35) !important;
+}
+
+html.theme-cream input::placeholder,
+html.theme-cream textarea::placeholder {
+  color: #916B6B !important;
+}
+
+/* Shiny Gold Buttons -> Terracotta/Espresso Luxury Cream Gradient */
+html.theme-cream .btn-shiny {
+  background: linear-gradient(135deg, #795757 0%, #916B6B 50%, #664343 100%) !important;
+  color: #FFF0D1 !important;
+  box-shadow: 0 4px 20px rgba(121, 87, 87, 0.35) !important;
+}
+
+html.theme-cream .btn-shiny * {
+  color: #FFF0D1 !important;
+}
+
+/* Glass Panels */
+html.theme-cream .glass-panel,
+html.theme-cream .glass-panel-dark {
+  background: rgba(255, 240, 209, 0.95) !important;
+  border-color: rgba(121, 87, 87, 0.3) !important;
+  color: #664343 !important;
+}
+
+html.theme-cream .gold-gradient-text {
+  background: linear-gradient(135deg, #795757 0%, #664343 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+html.theme-cream .gold-gradient-bg {
+  background: linear-gradient(135deg, #795757 0%, #664343 100%) !important;
+}
+
+html.theme-cream .charcoal-gradient-bg {
+  background: linear-gradient(135deg, #FAF3E0 0%, #FFF0D1 100%) !important;
+}
+
+html.theme-cream .shiny-gold-bg {
+  background: linear-gradient(135deg, #795757 0%, #664343 100%) !important;
+}
+
+/* Shiny Shimmer Button Effect */
+.btn-shiny {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shiny::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.4) 50%,
+    transparent 70%
+  );
+  transform: rotate(30deg) translateX(-150%);
+  animation: shimmer-sweep 4s infinite ease-in-out;
+}
+
+@keyframes shimmer-sweep {
+  0% { transform: rotate(30deg) translateX(-150%); }
+  20%, 100% { transform: rotate(30deg) translateX(150%); }
+}
+
+/* Pulse Ring animation */
+@keyframes pulse-ring-glow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(212, 175, 55, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+  }
+}
+
+.pulse-green,
+.pulse-gold {
+  animation: pulse-ring-glow 2.5s infinite;
+}
+
+/* Infinite Marquee Animation */
+@keyframes marquee-left {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle Floating Animation */
+@keyframes float-subtle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float-subtle 4s ease-in-out infinite;
+}
+
+/* Glowing Border on Hover */
+.glow-on-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glow-on-hover:hover {
+  box-shadow: 0 12px 32px -8px rgba(212, 175, 55, 0.35);
+  border-color: rgba(212, 175, 55, 0.6);
+  transform: translateY(-4px);
+}
+
